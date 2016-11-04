@@ -1,5 +1,3 @@
-# mojp wiki
-
 ## ダウンロード
 [リリースページ](https://github.com/fog-bank/mojp/releases)に移動し、Downloads にある mojp.zip をダウンロードする。
 
