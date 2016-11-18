@@ -1,1 +1,5 @@
-Welcome to the mojp wiki!
+* [[使い方|mojp 説明書]]
+ * [[Preview Pane を表示させる方法]]
+ * [[設定|設定ダイアログ]]
+  * [[付属 XML の説明|XML データの説明]] 
+* [[既知の不具合|不具合]]
