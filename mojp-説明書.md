@@ -1,6 +1,8 @@
 ## ダウンロード
 [リリースページ](https://github.com/fog-bank/mojp/releases)に移動し、Downloads にある mojp.zip をダウンロードする。
 
+必要なら、ファイルのプロパティからセキュリティのブロックを解除してください。
+
 ## インストール
 ZIP ファイルを適当なところに展開してください。更新の場合は上書きで OK です。
 
@@ -12,7 +14,7 @@ Windows 10 以外の場合は .NET Framework 4.6 以上が必要です。
 3. 本ソフトにそのカードの日本語テキストが表示されます。
 
 ## 図解
-![Fig1](https://cloud.githubusercontent.com/assets/22735830/19995938/1168a3ea-a29f-11e6-8b9c-c6240f367937.png)
+![Fig1](https://github.com/fog-bank/mojp/blob/master/images/screenshot2.png)
 
 1. MO の Preview Pane を手動で探します
 2. [[設定ダイアログ]]を開きます
