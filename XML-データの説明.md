@@ -22,7 +22,7 @@
       * `target="all|name|jaName|type|pt|related|wikilink|text"` 検索する文字列の対象。
       * `pattern=""` 検索する正規表現パターン。
       * `value=""` 置換する内容。
-      * `nodebug="true|false"` 置換結果を XML に出力しない場合は true 。
+      * `nodebug="true|false"` 置換結果を差分確認用の XML に出力しない場合は true 。
     * `<card>` 置換するカードテキスト。英語名が同じカードが無い場合は、何もしません。
     * `<type>` 指定した英語名のカードに対してカードタイプだけを置換します。
   * `<remove>`
