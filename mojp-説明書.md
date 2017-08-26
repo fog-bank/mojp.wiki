@@ -1,5 +1,5 @@
 ## ダウンロード
-[リリースページ](https://github.com/fog-bank/mojp/releases)に移動し、Downloads にある mojp.zip をダウンロードする。
+[リリースページ](https://github.com/fog-bank/mojp/releases)に移動し、Downloads にある mojp.zip をダウンロードします。
 
 必要なら、ファイルのプロパティからセキュリティのブロックを解除してください。
 
@@ -10,8 +10,8 @@ Windows 10 以外の場合は .NET Framework 4.6 以上が必要です。
 
 ## 使い方
 1. MO を起動し、コレクション画面や対戦画面などで [Preview Pane を表示させます](https://github.com/fog-bank/mojp/wiki/Preview-Pane-%E3%82%92%E8%A1%A8%E7%A4%BA%E3%81%95%E3%81%9B%E3%82%8B%E6%96%B9%E6%B3%95)。一度表示させたら最小化しても大丈夫です。
-2. MO で調べたいカードにマウスカーソルを移動させます。
-3. 本ソフトにそのカードの日本語テキストが表示されます。
+2. MO で調べたいカードにマウスカーソルを移動させます。すると、Preview Pane にそのカードが表示されます。
+3. Preview Pane の変化に対応して、本ソフトにそのカードの日本語テキストが表示されます。
 
 ## 図解
 ![Fig1](https://github.com/fog-bank/mojp/blob/master/images/screenshot2.png)
@@ -30,7 +30,7 @@ Windows 10 以外の場合は .NET Framework 4.6 以上が必要です。
 | MO を探す | MO の Preview Pane を手動で探します。 |
 | カード名をコピー | 現在表示しているカードの日本語名をクリップボードにコピーします。 |
 | カード名（英語）をコピー | 現在表示しているカードの英語名をクリップボードにコピーします。 |
-| カードを MTG Wiki で調べる | 現在表示しているカードに対応する [MTG Wiki](http://mtgwiki.com/) 内の個別評価ページを既定のブラウザで開きます。 |
+| カードを MTG Wiki で調べる | 現在表示しているカードに対応する、[MTG Wiki](http://mtgwiki.com/) 内の個別評価ページを既定のブラウザで開きます。 |
 | 5 秒間隠す | 5 秒間このソフトを非表示にします。タスクバーにも表示されません。 |
 | 設定 | [[設定ダイアログ]]を開きます。 |
 | 最小化 | アプリケーションを最小化します。 |
