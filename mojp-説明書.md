@@ -11,7 +11,9 @@ Windows 10 以外の場合は .NET Framework 4.6 以上が必要です。
 ## 使い方
 1. MO を起動し、コレクション画面や対戦画面などで [Preview Pane を表示させます](https://github.com/fog-bank/mojp/wiki/Preview-Pane-%E3%82%92%E8%A1%A8%E7%A4%BA%E3%81%95%E3%81%9B%E3%82%8B%E6%96%B9%E6%B3%95)。一度表示させたら最小化しても大丈夫です。
 2. MO で調べたいカードにマウスカーソルを移動させます。すると、Preview Pane にそのカードが表示されます。
-3. Preview Pane の変化に対応して、本アプリにそのカードの日本語テキストが表示されます。
+3. Preview Pane に対応して、本アプリにそのカードの日本語テキストが表示されます。
+
+なお、このアプリの起動時に [https://fog-bank.github.io/mojp/](https://fog-bank.github.io/mojp/) にアクセスして最新バージョンを確認するため、セキュリティソフトによるファイアウォールの警告が表示される場合があります。
 
 ## 図解
 ![Fig1](https://github.com/fog-bank/mojp/blob/master/images/screenshot2.png)
