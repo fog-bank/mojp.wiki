@@ -18,7 +18,7 @@ Windows 10 以外の場合は .NET Framework 4.6 以上が必要です。
 ## 図解
 ![Fig1](https://github.com/fog-bank/mojp/blob/master/images/screenshot2.png)
 
-1. MO の Preview Pane を手動で探します
+1. MO の Preview Pane を手動で探します（既定では [4 秒ごとに自動で探す](https://github.com/fog-bank/mojp/wiki/%E8%A8%AD%E5%AE%9A%E3%83%80%E3%82%A4%E3%82%A2%E3%83%AD%E3%82%B0#mo-%E3%81%AE-preview-pane-%E3%82%92%E8%87%AA%E5%8B%95%E7%9A%84%E3%81%AB%E8%A6%8B%E3%81%A4%E3%81%91%E3%82%8B)ので、このボタンを押す必要はありません）
 2. [[設定ダイアログ]]を開きます
 3. 現在表示しているカードの日本語名（ツールチップには英語名も一緒に表示されます）
 4. 現在表示しているカードのカードタイプ
