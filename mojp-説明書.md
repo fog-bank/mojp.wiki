@@ -1,11 +1,9 @@
 ## ダウンロード
-[リリースページ](https://github.com/fog-bank/mojp/releases)に移動し、Downloads にある mojp.zip をダウンロードします。
-
+[リリースページ](https://github.com/fog-bank/mojp/releases)に移動し、Downloads にある mojp.zip をダウンロードします。  
 必要なら、ファイルのプロパティからセキュリティのブロックを解除してください。
 
 ## インストール
-ZIP ファイルを適当なところに展開してください。更新の場合は上書きで OK です。
-
+ZIP ファイルを適当なところ（管理者権限の確認が不要な場所）に展開してください。更新の場合は上書きで OK です。  
 Windows 10 以外の場合は .NET Framework 4.6 以上が必要です。
 
 ## 使い方
@@ -13,7 +11,7 @@ Windows 10 以外の場合は .NET Framework 4.6 以上が必要です。
 2. MO で調べたいカードにマウスカーソルを移動させます。すると、Preview Pane にそのカードが表示されます。
 3. Preview Pane に対応して、本アプリにそのカードの日本語テキストが表示されます。
 
-なお、このアプリの起動時に [https://fog-bank.github.io/mojp/](https://fog-bank.github.io/mojp/) にアクセスして最新バージョンを確認するため、セキュリティソフトによるファイアウォールの警告が表示される場合があります。
+なお、このアプリの起動時に、https://fog-bank.github.io/mojp/ にアクセスして最新バージョンを確認したり、http://pdmtgo.com/ にアクセスして Penny Dreadful のカードリストを取得したりするため、セキュリティソフトによるファイアウォールの警告が表示される場合があります。
 
 ## 図解
 ![Fig1](https://github.com/fog-bank/mojp/blob/develop/images/screenshot2.png)
