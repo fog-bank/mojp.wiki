@@ -1,5 +1,5 @@
 ## ダウンロード
-[リリースページ](https://github.com/fog-bank/mojp/releases)に移動し、Downloads にある mojp.zip をダウンロードします。  
+[リリースページ](https://github.com/fog-bank/mojp/releases)に移動し、Assets にある mojp.zip をダウンロードします。  
 必要なら、ファイルのプロパティからセキュリティのブロックを解除してください。
 
 ## インストール
