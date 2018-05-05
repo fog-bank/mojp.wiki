@@ -11,7 +11,7 @@ Windows 10 以外の場合は .NET Framework 4.6 以上が必要です。
 2. MO で調べたいカードにマウスカーソルを移動させます。すると、Preview Pane にそのカードが表示されます。
 3. Preview Pane の表示変化に対応して、本アプリにそのカードの日本語テキストが表示されます。
 
-なお、このアプリの起動時に、セキュリティソフトによるファイアウォールの警告が表示される場合があります。これは、https://fog-bank.github.io/mojp/ にアクセスして最新バージョンを確認したり、http://pdmtgo.com/ にアクセスして Penny Dreadful のカードリストを取得したりするためです。これらのインターネットに接続する機能は設定ダイアログから無効にすることができます。
+なお、このアプリの起動時に、セキュリティソフトによるファイアウォールの警告が表示される場合があります。これは、https://fog-bank.github.io/mojp/ にアクセスして最新バージョンを確認したり、http://pdmtgo.com/ にアクセスして Penny Dreadful のカードリストを取得したりするためです。これらのインターネットに接続する機能は[[設定ダイアログ]]から無効にすることができます。
 
 ## 図解
 ![Fig1](https://github.com/fog-bank/mojp/blob/develop/images/screenshot2.png)
