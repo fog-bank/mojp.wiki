@@ -7,9 +7,9 @@ ZIP ファイルを適当なところ（管理者権限の確認が不要な場�
 Windows 10 以外の場合は .NET Framework 4.6 以上が必要です。
 
 ## 使い方
-1. MO を起動し、コレクション画面や対戦画面などで [Preview Pane を表示させます](https://github.com/fog-bank/mojp/wiki/Preview-Pane-%E3%82%92%E8%A1%A8%E7%A4%BA%E3%81%95%E3%81%9B%E3%82%8B%E6%96%B9%E6%B3%95)。一度表示させたら最小化しても大丈夫です。
+1. MO を起動し、コレクション画面や対戦画面などで [Preview Pane を表示させます](https://github.com/fog-bank/mojp/wiki/Preview-Pane-%E3%82%92%E8%A1%A8%E7%A4%BA%E3%81%95%E3%81%9B%E3%82%8B%E6%96%B9%E6%B3%95)。一度表示させたら Preview Pane は最小化しても大丈夫です。
 2. MO で調べたいカードにマウスカーソルを移動させます。すると、Preview Pane にそのカードが表示されます。
-3. Preview Pane に対応して、本アプリにそのカードの日本語テキストが表示されます。
+3. Preview Pane の表示変化に対応して、本アプリにそのカードの日本語テキストが表示されます。
 
 なお、このアプリの起動時に、https://fog-bank.github.io/mojp/ にアクセスして最新バージョンを確認したり、http://pdmtgo.com/ にアクセスして Penny Dreadful のカードリストを取得したりするため、セキュリティソフトによるファイアウォールの警告が表示される場合があります。
 
