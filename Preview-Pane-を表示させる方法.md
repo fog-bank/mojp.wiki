@@ -1,4 +1,6 @@
-本アプリは MO の Preview Pane に表示されているテキストを取得することで機能しています。以下のいずれかの方法で Preview Pane を表示するようにしてください。
+このアプリは MO の Preview Pane に表示されているテキストを取得することで機能しています。以下のいずれかの方法で Preview Pane を表示するようにしてください。
+
+なお、カードをズームしたままマウスカーソルを移動した場合や、素早くマウスカーソルを移動した場合、Preview Pane の表示が変わらないため、このアプリの表示も変わらないことがあります。
 
 ## ACCOUNT 画面から
 「Display & Sound Settings」内の右下にある「Display Card Preview Window」にチェックを入れます。
