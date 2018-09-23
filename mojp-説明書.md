@@ -1,10 +1,20 @@
 ## ダウンロード
+### ZIP 版
 [リリースページ](https://github.com/fog-bank/mojp/releases)に移動し、Assets にある mojp.zip をダウンロードします。  
 必要なら、ファイルのプロパティからセキュリティのブロックを解除してください。
 
+### インストーラー版
+[リリースページ](https://github.com/fog-bank/mojp/releases)に移動し、Assets にある setup.exe をダウンロードします。  
+ファイルのプロパティからセキュリティのブロックを解除しておくと、インストーラー起動時の手間が減ります。（参照：[Windows 10で、ダウンロードしたファイルのブロック設定を解除する](http://www.atmarkit.co.jp/ait/articles/1603/11/news050.html)）
+
 ## インストール
+### ZIP 版
 ZIP ファイルを適当なところ（管理者権限の確認が不要な場所）に展開してください。更新の場合は上書きで OK です。  
 Windows 10 以外の場合は .NET Framework 4.6 以上が必要です。
+
+### インストーラー版
+setup.exe を実行してください。途中、Windows SmartScreen によるブロックや、発行元を確認できない旨のセキュリティ警告が表示される場合があります。前者は「詳細情報」をクリックすると、「実行する」が選べるようになります。  
+インストール先は`%LocalAppData%\Apps\2.0\○○\□□\mojp..tion_△△`になります。
 
 ## 使い方
 1. MO を起動し、コレクション画面や対戦画面などで [Preview Pane を表示させます](https://github.com/fog-bank/mojp/wiki/Preview-Pane-%E3%82%92%E8%A1%A8%E7%A4%BA%E3%81%95%E3%81%9B%E3%82%8B%E6%96%B9%E6%B3%95)。一度表示させたら Preview Pane は最小化しても大丈夫です。
