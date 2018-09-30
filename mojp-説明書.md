@@ -16,6 +16,8 @@ Windows 10 以外の場合は .NET Framework 4.6 以上が必要です。
 setup.exe を実行してください。途中、Windows SmartScreen によるブロックや、発行元を確認できない旨のセキュリティ警告が表示される場合があります。前者は「詳細情報」をクリックすると、「実行する」が選べるようになります。  
 インストール先は`%LocalAppData%\Apps\2.0\○○\□□\mojp..tion_△△`になります。
 
+更新はほぼ自動で行われますが、「今すぐダウンロードしますか？」で「スキップ」を選ぶと、1 週間は更新されません。また、更新時にも Windows SmartScreen によりブロックされる場合があります。
+
 ## 使い方
 1. MO を起動し、コレクション画面や対戦画面などで [Preview Pane を表示させます](https://github.com/fog-bank/mojp/wiki/Preview-Pane-%E3%82%92%E8%A1%A8%E7%A4%BA%E3%81%95%E3%81%9B%E3%82%8B%E6%96%B9%E6%B3%95)。一度表示させたら Preview Pane は最小化しても大丈夫です。
 2. MO で調べたいカードにマウスカーソルを移動させます。すると、Preview Pane にそのカードが表示されます。
