@@ -3,7 +3,7 @@
 なお、カードをズームしたままマウスカーソルを移動した場合や、素早くマウスカーソルを移動した場合、Preview Pane の表示が変わらないため、このアプリの表示も変わらないことがあります。
 
 ## 設定画面から
-「Display & Sound Settings」内の右下にある「Display Card Preview Window」にチェックを入れます。
+右上の歯車アイコンから設定を開き、「Display & Sound Settings」内の右下にある「Display Card Preview Window」にチェックを入れます。
 
 ![Fig1](https://github.com/fog-bank/mojp/blob/master/images/mo_settings.png)
 
