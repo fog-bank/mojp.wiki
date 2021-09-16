@@ -7,7 +7,7 @@ ZIP 版とインストーラー版の違いは、インストール方法と、�
 
 ### インストーラー版
 [リリースページ](https://github.com/fog-bank/mojp/releases)に移動し、Assets にある setup.exe をダウンロードします。  
-ファイルのプロパティからセキュリティのブロックを解除しておくと、インストーラー起動時の手間が減ります。（参照：[Windows 10で、ダウンロードしたファイルのブロック設定を解除する](http://www.atmarkit.co.jp/ait/articles/1603/11/news050.html)）
+ファイルのプロパティからセキュリティのブロックを解除しておくと、インストーラー起動時の手間が減ります。（参照：[Windows 10で、ダウンロードしたファイルのブロック設定を解除する：Tech TIPS - ＠IT](http://www.atmarkit.co.jp/ait/articles/1603/11/news050.html)）
 
 ## インストール
 ### ZIP 版
@@ -15,7 +15,8 @@ ZIP ファイルを適当なところ（管理者権限の確認が不要な場�
 Windows 10 以外の場合は .NET Framework 4.6 以上が必要です。
 
 ### インストーラー版
-setup.exe を実行してください。途中、Windows SmartScreen によるブロックや、発行元を確認できない旨のセキュリティ警告が表示される場合があります。前者は「詳細情報」をクリックすると、「実行する」が選べるようになります。  
+setup.exe を実行してください。途中、Windows SmartScreen によるブロックや、発行元を確認できない旨のセキュリティ警告が表示される場合があります。前者は「詳細情報」をクリックすると、「実行する」が選べるようになります。（参照：[富士通Q&A - 「WindowsによってPCが保護されました」と表示されます。 - FMVサポート : 富士通パソコン](https://www.fmworld.net/cs/azbyclub/qanavi/jsp/qacontents.jsp?PID=0209-8188)）
+
 インストール先は`%LocalAppData%\Apps\2.0\○○\□□\mojp..tion_△△`になります。
 
 更新はほぼ自動で行われますが、「今すぐダウンロードしますか？」が表示された場合に「スキップ」を選ぶと、1 週間は更新されません。また、更新時にも Windows SmartScreen によりブロックされる場合があります。
