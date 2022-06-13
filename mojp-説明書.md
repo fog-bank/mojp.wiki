@@ -2,23 +2,24 @@
 ZIP 版とインストーラー版の違いは、インストール方法と、新バージョンの確認や自動インストールの機能のみで、それ以外の機能には差がありません。
 
 ### ZIP 版
-[リリースページ](https://github.com/fog-bank/mojp/releases)に移動し、Assets にある mojp.zip をダウンロードします。  
+[ホームページ](https://fog-bank.github.io/mojp/)のリンクか、[リリースページ](https://github.com/fog-bank/mojp/releases)の Assets から、mojp.zip をダウンロードします。  
 必要なら、ファイルのプロパティからセキュリティのブロックを解除してください。
 
 ### インストーラー版
-[リリースページ](https://github.com/fog-bank/mojp/releases)に移動し、Assets にある setup.exe をダウンロードします。  
+[ホームページ](https://fog-bank.github.io/mojp/)のリンクか、[リリースページ](https://github.com/fog-bank/mojp/releases)の Assets から、setup.exe をダウンロードします。  
 ファイルのプロパティからセキュリティのブロックを解除しておくと、インストーラー起動時の手間が減ります。（参照：[Windows 10で、ダウンロードしたファイルのブロック設定を解除する：Tech TIPS - ＠IT](http://www.atmarkit.co.jp/ait/articles/1603/11/news050.html)）
 
 ### オフライン版
+[ホームページ](https://fog-bank.github.io/mojp/)のリンクか、[リリースページ](https://github.com/fog-bank/mojp/releases)の Assets から、mojp_offline.zip をダウンロードします。  
 カードテキストを収録した XML ファイルを実行ファイルに内蔵し、インターネットを使う機能を無効化している以外は ZIP 版と同様です。セキュリティ対策ソフトが何に反応してブロックしているのかわからないため、極力機能を絞ったお試しバージョンです。
 
 ## インストール
-### ZIP 版
+### ZIP 版 & オフライン版
 ZIP ファイルを適当なところ（管理者権限の確認が不要な場所）に展開してください。更新の場合は上書きで OK です。  
-Windows 10 以外の場合は .NET Framework 4.6 以上が必要です。
+Windows 7 か Windows 8 の場合は .NET Framework 4.6 以上が必要です。
 
 ### インストーラー版
-setup.exe を実行してください。途中、Windows SmartScreen によるブロックや、発行元を確認できない旨のセキュリティ警告が表示される場合があります。前者は「詳細情報」をクリックすると、「実行する」が選べるようになります。（参照：[富士通Q&A - 「WindowsによってPCが保護されました」と表示されます。 - FMVサポート : 富士通パソコン](https://www.fmworld.net/cs/azbyclub/qanavi/jsp/qacontents.jsp?PID=0209-8188)）
+初回のみ setup.exe を実行してください。途中、Windows SmartScreen によるブロックや、発行元を確認できない旨のセキュリティ警告が表示される場合があります。前者は「詳細情報」をクリックすると、「実行する」が選べるようになります。（参照：[富士通Q&A - 「WindowsによってPCが保護されました」と表示されます。 - FMVサポート : 富士通パソコン](https://www.fmworld.net/cs/azbyclub/qanavi/jsp/qacontents.jsp?PID=0209-8188)）
 
 インストール先は`%LocalAppData%\Apps\2.0\○○\□□\mojp..tion_△△`になります。
 
