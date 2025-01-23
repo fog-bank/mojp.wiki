@@ -25,7 +25,7 @@ Windows 7 か Windows 8 の場合は .NET Framework 4.6 以上が必要です。
 
 更新はほぼ自動で行われますが、「今すぐダウンロードしますか？」が表示された場合に「スキップ」を選ぶと、1 週間は更新されません。また、更新時にも Windows SmartScreen によりブロックされる場合があります。
 
-## 使い方
+## 使い方 (v2.x まで)
 1. MO を起動し、コレクション画面や対戦画面などで [Preview Pane を表示させます](https://github.com/fog-bank/mojp/wiki/Preview-Pane-%E3%82%92%E8%A1%A8%E7%A4%BA%E3%81%95%E3%81%9B%E3%82%8B%E6%96%B9%E6%B3%95)。一度表示させたら Preview Pane は最小化しても大丈夫です。
 2. MO で調べたいカードにマウスカーソルを移動させます。すると、Preview Pane にそのカードが表示されます。
 3. Preview Pane の表示変化に対応して、本ツールにそのカードの日本語テキストが表示されます。
