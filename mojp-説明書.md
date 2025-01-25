@@ -6,11 +6,11 @@ ZIP 版とインストーラー版の違いは、インストール方法と、�
 必要なら、ファイルのプロパティからセキュリティのブロックを解除してください。
 
 ### インストーラー版
-[ホームページ](https://fog-bank.github.io/mojp/)内のダウンロードのリンクか、[リリースページ](https://github.com/fog-bank/mojp/releases)の Assets から、setup.exe をダウンロードします。  
+[ホームページ](https://fog-bank.github.io/mojp/)内のダウンロードリンクか、[リリースページ](https://github.com/fog-bank/mojp/releases)の Assets から、setup.exe をダウンロードします。  
 ファイルのプロパティからセキュリティのブロックを解除しておくと、インストーラー起動時の手間が減ります。（参照：[Windows 10で、ダウンロードしたファイルのブロック設定を解除する：Tech TIPS - ＠IT](http://www.atmarkit.co.jp/ait/articles/1603/11/news050.html)）
 
 ### オフライン版
-[ホームページ](https://fog-bank.github.io/mojp/)のリンクか、[リリースページ](https://github.com/fog-bank/mojp/releases)の Assets から、mojp_offline.zip をダウンロードします。  
+[ホームページ](https://fog-bank.github.io/mojp/)内のダウンロードリンクか、[リリースページ](https://github.com/fog-bank/mojp/releases)の Assets から、mojp_offline.zip をダウンロードします。  
 カードテキストを収録した XML ファイルを実行ファイルに内蔵し、インターネットを使う機能を無効化している以外は ZIP 版と同様です。セキュリティ対策ソフトが何に反応してブロックしているのかわからないため、極力機能を絞ったお試しバージョンです。
 
 ## インストール
