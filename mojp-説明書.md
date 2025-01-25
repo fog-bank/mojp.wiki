@@ -2,11 +2,11 @@
 ZIP 版とインストーラー版の違いは、インストール方法と、新バージョンの確認や自動インストールの機能のみで、それ以外の機能には差がありません。
 
 ### ZIP 版
-[ホームページ](https://fog-bank.github.io/mojp/)のリンクか、[リリースページ](https://github.com/fog-bank/mojp/releases)の Assets から、mojp.zip をダウンロードします。  
+[ホームページ](https://fog-bank.github.io/mojp/)内のダウンロードリンクか、[リリースページ](https://github.com/fog-bank/mojp/releases)の Assets から、mojp.zip をダウンロードします。  
 必要なら、ファイルのプロパティからセキュリティのブロックを解除してください。
 
 ### インストーラー版
-[ホームページ](https://fog-bank.github.io/mojp/)のリンクか、[リリースページ](https://github.com/fog-bank/mojp/releases)の Assets から、setup.exe をダウンロードします。  
+[ホームページ](https://fog-bank.github.io/mojp/)内のダウンロードのリンクか、[リリースページ](https://github.com/fog-bank/mojp/releases)の Assets から、setup.exe をダウンロードします。  
 ファイルのプロパティからセキュリティのブロックを解除しておくと、インストーラー起動時の手間が減ります。（参照：[Windows 10で、ダウンロードしたファイルのブロック設定を解除する：Tech TIPS - ＠IT](http://www.atmarkit.co.jp/ait/articles/1603/11/news050.html)）
 
 ### オフライン版
