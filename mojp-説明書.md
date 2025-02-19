@@ -21,7 +21,7 @@ Windows 7 か Windows 8 の場合は .NET Framework 4.6 以上が必要です。
 ### インストーラー版
 初回のみ setup.exe を実行してください。途中、Windows SmartScreen によるブロックや、発行元を確認できない旨のセキュリティ警告が表示される場合があります。前者は「詳細情報」をクリックすると、「実行する」が選べるようになります。（参照：[富士通Q&A - 「WindowsによってPCが保護されました」と表示されます。 - FMVサポート : 富士通パソコン](https://www.fmworld.net/cs/azbyclub/qanavi/jsp/qacontents.jsp?PID=0209-8188)）
 
-インストール先は`%LocalAppData%\Apps\3.0\○○\□□\mojp..tion_△△`になります。
+インストール先は`%LocalAppData%\Apps\2.0\○○\□□\mojp..tion_△△`になります。
 
 更新は基本的に自動で行われますが、任意アップデートのバージョンの場合は「今すぐダウンロードしますか？」が表示され、そこで「スキップ」を選ぶと、1 週間は更新されません。また、更新時にも Windows SmartScreen によりブロックされる場合があります。
 
